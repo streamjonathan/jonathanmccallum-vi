@@ -31,8 +31,8 @@ Và đầy tớ ông được lành ngay lúc đó.
 
 Đọc thêm:
 
+- [Đầy Tớ Của Viên Đội Trưởng: Hãy Chỉ Nói Một Lời — Matthew 8:5-13](https://jonathanmccallum-vi.pages.dev/2026/11/24/the-centurions-servant/)
 - [Người Đàn Bà Ca-na-an: Ngay Cả Chó Con Cũng Ăn Những Mẩu Bánh Vụn](https://jonathanmccallum-vi.pages.dev/2026/11/24/the-canaanite-woman/)
 - [Vua Tôi Tớ — Ngài Đã Rửa Chân Cho Họ](https://jonathanmccallum-vi.pages.dev/2026/11/24/the-servant-king/)
 - [Đầy Tớ Không Tha Thứ: Được Tha Nhiều, Tha Ít](https://jonathanmccallum-vi.pages.dev/2026/11/24/the-unforgiving-servant/)
 - [Người Bại Xuống Qua Mái Nhà: Bốn Người Bạn, Một Mái Nhà, Một Lời Nói](https://jonathanmccallum-vi.pages.dev/2026/11/24/the-paralysed-man-through-the-roof/)
-- [Người Phong Được Lành: Chúa Giê-xu Chạm Vào Người Không Ai Chạm](https://jonathanmccallum-vi.pages.dev/2026/11/24/the-leper-healed/)
